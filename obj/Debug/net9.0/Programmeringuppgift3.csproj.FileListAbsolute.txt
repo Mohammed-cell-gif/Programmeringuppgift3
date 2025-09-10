@@ -1,0 +1,14 @@
+C:\GitHub\Programmeringuppgift3\bin\Debug\net9.0\Programmeringuppgift3.exe
+C:\GitHub\Programmeringuppgift3\bin\Debug\net9.0\Programmeringuppgift3.deps.json
+C:\GitHub\Programmeringuppgift3\bin\Debug\net9.0\Programmeringuppgift3.runtimeconfig.json
+C:\GitHub\Programmeringuppgift3\bin\Debug\net9.0\Programmeringuppgift3.dll
+C:\GitHub\Programmeringuppgift3\bin\Debug\net9.0\Programmeringuppgift3.pdb
+C:\GitHub\Programmeringuppgift3\obj\Debug\net9.0\Programmeringuppgift3.GeneratedMSBuildEditorConfig.editorconfig
+C:\GitHub\Programmeringuppgift3\obj\Debug\net9.0\Programmeringuppgift3.AssemblyInfoInputs.cache
+C:\GitHub\Programmeringuppgift3\obj\Debug\net9.0\Programmeringuppgift3.AssemblyInfo.cs
+C:\GitHub\Programmeringuppgift3\obj\Debug\net9.0\Programmeringuppgift3.csproj.CoreCompileInputs.cache
+C:\GitHub\Programmeringuppgift3\obj\Debug\net9.0\Programmeringuppgift3.dll
+C:\GitHub\Programmeringuppgift3\obj\Debug\net9.0\refint\Programmeringuppgift3.dll
+C:\GitHub\Programmeringuppgift3\obj\Debug\net9.0\Programmeringuppgift3.pdb
+C:\GitHub\Programmeringuppgift3\obj\Debug\net9.0\Programmeringuppgift3.genruntimeconfig.cache
+C:\GitHub\Programmeringuppgift3\obj\Debug\net9.0\ref\Programmeringuppgift3.dll
